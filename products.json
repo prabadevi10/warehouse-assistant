@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "description": "A high-performance laptop for work and gaming.",
+        "category": "Electronics",
+        "price": 1200.00,
+        "stock": 50
+    },
+    {
+        "id": 2,
+        "name": "Office Chair",
+        "description": "Ergonomic office chair with adjustable height.",
+        "category": "Furniture",
+        "price": 250.00,
+        "stock": 30
+    },
+    {
+        "id": 3,
+        "name": "Wireless Mouse",
+        "description": "Bluetooth wireless mouse with long battery life.",
+        "category": "Electronics",
+        "price": 25.00,
+        "stock": 100
+    },
+    {
+        "id": 4,
+        "name": "Notebook",
+        "description": "Spiral-bound notebook for notes and sketches.",
+        "category": "Stationery",
+        "price": 5.00,
+        "stock": 200
+    },
+    {
+        "id": 5,
+        "name": "Coffee Mug",
+        "description": "Insulated coffee mug that keeps drinks hot.",
+        "category": "Kitchen",
+        "price": 15.00,
+        "stock": 75
+    }
+]
